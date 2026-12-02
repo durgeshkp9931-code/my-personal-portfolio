@@ -1,0 +1,156 @@
+<html>
+<head><style>
+*{
+box-sizing: border-box;
+}
+body{
+margin: 0;
+font-family: Arial, sans-serif;
+background:#fof8ff;
+color: #24364b;
+}
+.navbar {
+background: #102b4e;
+padding: 18px 5%;
+display: flex;
+justify-content: space-between;
+align-items : center;
+flex-wrap: wrap;
+gap: 15px;
+}
+.logo {
+color:#7dd3fc;
+margin:0;
+}
+.nav-links{
+display: flex;
+flex-wrap:wrap;
+gap: 15px;
+}
+.nav-links a:hover{
+color: black;
+background:pink;
+}
+.hero{
+min-height: 430px;
+padding: 55px 8%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 35px;
+}
+.hero-text{
+flex:1;
+}
+.welcome{
+color:#1769aa;
+font-weight:bold;
+letter-spacing:1px;
+}
+.hero-text h1{
+font-size:36px;
+line-height:1.3;
+}
+.hero-text h1 span {
+color:#1769aa;
+}
+.hero-text h2{
+font-size:20px;
+color:#345b80;
+}
+.hero-text p{
+line-height:1.8;
+}
+.hero-btn {
+display:inline-block;
+background:#1769aa;
+color:white;
+text-decoration:none;
+padding:12;px 20px;
+border-radius:8px;
+margin-top: 12px;}
+.hero-image img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:0;
+border:5px solid white;
+box-shadow:0 5px 18px #b5cbeo;
+}
+marquee{
+background:#dcecff;
+color:#1769aa;
+padding:15px;
+font-weight:bold;
+}
+@media(max-width:600px){
+.hero {
+flex-direction: column-reverse;
+text-align:center;
+padding:35px 20px;
+}
+.hero-image:{
+flex-basis:auto;
+width:200px;
+height:200px;
+}
+.hero-image img{
+height:100%;
+width:100%;
+object-fit:cover;
+border-radius:10px;
+border:5px solid white;
+box-shadow:0 5px 18px #b5cbeo;
+}
+.hero-text h1{
+font-size:28px;
+width:200px;
+}
+.hero-text h1{
+font-size:28px;}
+.navbar{
+justify-content:center;
+}
+.nav-links{
+justify-content:center;
+}
+}
+</style> <title>My Personal Portfolio</title></head>
+<body>
+<header id = "home">
+<nav class = "navbar">
+<h2 class="logo">Ranjana Maurya</h2>
+<div class="nav-links">
+<a href="Home.html">Home</a>
+<a href="1.html">About me</a>
+<a href="My Skills.html">My Skills</a>
+<a href="Education.html">Education</a>
+<a href="Project.html">Project</a>
+<a href="Contact.html">Contact</a>
+</div>
+</nav>
+</header>
+<section class="hero">
+<div class="hero-text">
+<p class="welcome">WELCOME TO MY PORTFOLIO </p>
+<h1>Hello,I am <span>Ranjana Maurya</span></h1>
+<h2>Student & Aspiring Web designer</h2>
+<p>I am learning HTML and CSS to create beautiful websites and improve my skills . I believe in learning something new everyday.</p>
+<a href="About Me" class="hero-btn">
+Explore more--
+</a>
+</div>
+<div class="hero-image">
+<img src="photo 3.jpeg" alt="Ranjana Maurya"></div>
+</section>
+<marquee direction="left" scrollamount="4">
+Welcome to my Personal Portfolio ! Keep Learning , Keep Growing!</marquee>
+
+
+
+
+
+
+
+
+</body></html>

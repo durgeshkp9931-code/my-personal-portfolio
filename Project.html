@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Projects</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    color: #24364b;
+}
+
+#projects {
+    padding: 35px 20px;
+    text-align: center;
+}
+
+#projects h1 {
+    color: #1769aa;
+    font-size: 36px;
+}
+
+.subtitle {
+    color: #526579;
+    line-height: 1.7;
+}
+
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.project-box {
+    background-color: white;
+    width: 300px;
+    max-width: 100%;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #c5d5e5;
+    border-bottom: 4px solid #2784d8;
+    text-align: left;
+}
+
+.project-box img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.project-box h2 {
+    color: #1769aa;
+    font-size: 22px;
+}
+
+.project-box p {
+    line-height: 1.7;
+    color: #526579;
+}
+
+.tech {
+    display: inline-block;
+    background-color: #e5f1ff;
+    color: #1769aa;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.more-projects {
+    background-color: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #c5d5e5;
+}
+
+.more-projects h2 {
+    color: #1769aa;
+}
+
+footer {
+    background-color: #102b4e;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    #projects h1 {
+        font-size: 30px;
+    }
+
+    .project-box {
+        width: 100%;
+    }
+}
+.project-link {
+    color: #1769aa;
+    text-decoration: none;
+}
+
+.project-link:hover {
+    color: #2784d8;
+    text-decoration: underline;
+}
+</style>
+</head>
+
+<body>
+
+<section id="projects">
+
+    <h1>My Projects</h1>
+
+    <p class="subtitle">
+        Here are some of my projects created
+        using HTML and CSS.
+        <br>
+        Learning, Creating and Growing!
+    </p>
+
+    <div class="project-container">
+
+        <div class="project-box">
+            <img src="SCPM.jpeg"
+                 alt="Hospital Website">
+
+            <h2>Hospital Website</h2>
+
+            <p>
+                A website for SCPM Hospital
+                with Home, About, Services
+                and Contact sections.
+            </p>
+
+            <span class="tech">HTML | CSS</span>
+        </div>
+
+        <div class="project-box">
+            <img src="1.jpeg"
+                 alt="Admission Form">
+
+            <h2><a href="admission.html" class="project-link">Admission Form </a> </h2>
+
+            <p>
+                A student admission form
+                with Name, Email, Course
+                and Submit button.
+            </p>
+
+            <span class="tech">HTML</span>
+        </div>
+
+        <div class="project-box">
+		<a href="Home.html">
+            <img src="2.jpeg"
+                 alt="Personal Portfolio">
+</a>
+            <h2><a href="Home.html" class="project-link">Personal Portfolio</a></h2>
+
+            <p>
+                My personal website to
+                introduce myself, my skills,
+                education and projects.
+            </p>
+
+            <span class="tech">HTML | CSS</span>
+        </div>
+
+    </div>
+
+    <div class="more-projects">
+        <h2>More Projects Coming Soon!</h2>
+
+        <p>
+            I am learning new things and
+            building my skills every day.
+        </p>
+
+        <p>💙 Keep Learning, Keep Growing!</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Ranjana Maurya</p>
+    <p>Thank You for Visiting My Portfolio!</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Admission Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf4ff;
+            margin: 0;
+            padding: 25px 12px;
+        }
+
+        .form-container {
+            max-width: 550px;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #c5d5e5;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1769aa;
+        }
+
+        p {
+            text-align: center;
+            color: #555;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #24364b;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 11px;
+            margin-top: 6px;
+            border: 1px solid #b5cbe0;
+            border-radius: 7px;
+            font-size: 15px;
+        }
+
+        .gender input {
+            width: auto;
+        }
+
+        .gender label {
+            display: inline-block;
+            margin-right: 12px;
+            font-weight: normal;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 22px;
+            padding: 13px;
+            background-color: #1769aa;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #102b4e;
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: #1769aa;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form-container">
+
+    <h1>Student Admission Form</h1>
+
+    <p>Please fill in your details below</p>
+
+    <form>
+
+        <label>Student Name:</label>
+        <input type="text"
+               placeholder="Enter student name"
+               required>
+
+        <label>Father's Name:</label>
+        <input type="text"
+               placeholder="Enter father's name"
+               required>
+
+        <label>Mother's Name:</label>
+        <input type="text"
+               placeholder="Enter mother's name"
+               required>
+
+        <label>Email Address:</label>
+        <input type="email"
+               placeholder="Enter email address"
+               required>
+
+        <label>Mobile Number:</label>
+        <input type="tel"
+               placeholder="Enter mobile number"
+               pattern="[0-9]{10}"
+               required>
+
+        <label>Date of Birth:</label>
+        <input type="date" required>
+
+        <label>Gender:</label>
+        <div class="gender">
+            <label>
+                <input type="radio" name="gender" value="Male">
+                Male
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="Female">
+                Female
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="Other">
+                Other
+            </label>
+        </div>
+
+        <label>Select Course:</label>
+        <select required>
+            <option value="">Choose your course</option>
+            <option>B.Sc.</option>
+            <option>B.Com.</option>
+            <option>BCA</option>
+            <option>O Level</option>
+            <option>Other</option>
+        </select>
+
+        <label>Address:</label>
+        <textarea rows="3"
+                  placeholder="Enter your address"
+                  required></textarea>
+
+        <button type="submit">Submit Application</button>
+
+    </form>
+
+    <a class="back-link" href="Home.html">
+        ← Back to Home
+    </a>
+
+</div>
+
+</body>
+</html>
